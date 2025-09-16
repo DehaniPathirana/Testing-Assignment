@@ -35,13 +35,7 @@ Tourzee is built using the following technologies:
 - Node.js
 - Google Maps API
 
-## Team
-Tourzee is the brainchild of a dedicated team of developers and visionaries:
 
-- [Imesh Pasinda](https://github.com/imeshpasinda)
-- [Darshi Buddhini](https://github.com/darshibuddhini)
-- [Dinithi Mendis](https://github.com/dinithi27)
-- [Kimuthu Gamage](https://github.com/kimuthuug)
 
 ## How to Use
 1. Clone the repository.
